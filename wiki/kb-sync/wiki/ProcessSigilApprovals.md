@@ -1,0 +1,14 @@
+# ProcessSigilApprovals
+
+## Summary
+Offline draft template for ProcessSigilApprovals staged from scripts/process-sigil-approvals.mjs.
+
+## Purpose & Scope
+Draft specification for ProcessSigilApprovals. Synthesized via OfflineTemplateProvider.
+
+## Operations & Details
+- Source: `scripts/process-sigil-approvals.mjs`
+- Staged Pack: `c:/dev/kb-sync/obsidian/vault/_kb-sync-staging/kb-sync/20260824-223815`
+
+## Related Pages
+- [[kb-sync/wiki/Index]]

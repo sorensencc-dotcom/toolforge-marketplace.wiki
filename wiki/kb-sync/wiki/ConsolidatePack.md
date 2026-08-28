@@ -1,0 +1,14 @@
+# ConsolidatePack
+
+## Summary
+Offline draft template for ConsolidatePack staged from scripts/consolidate-pack.mjs.
+
+## Purpose & Scope
+Draft specification for ConsolidatePack. Synthesized via OfflineTemplateProvider.
+
+## Operations & Details
+- Source: `scripts/consolidate-pack.mjs`
+- Staged Pack: `c:/dev/kb-sync/obsidian/vault/_kb-sync-staging/kb-sync/20260824-223815`
+
+## Related Pages
+- [[kb-sync/wiki/Index]]
