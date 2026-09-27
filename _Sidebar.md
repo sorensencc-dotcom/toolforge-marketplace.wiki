@@ -22,6 +22,5 @@
 - [[Operator Guide|OPERATOR_GUIDE]]
 
 #### Architecture & Subsystems
-- [[KB Sync DAG Structure|KB_SYNC_DAG]]
 - [[Documentation Catalog|DOCS_INDEX]]
 - [[Audit Log|Log]]
