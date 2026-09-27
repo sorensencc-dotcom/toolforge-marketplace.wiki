@@ -1,3 +1,11 @@
+<!--
+title: "OllamaProvider and staging deployment — evidence-gated index"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: product-toolforge
+-->
+
 # OllamaProvider and staging deployment — evidence-gated index
 
 **Status**: Current readiness unverified; production promotion blocked

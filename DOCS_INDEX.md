@@ -1,3 +1,11 @@
+<!--
+title: "Toolforge Documentation Index"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: product-toolforge
+-->
+
 # Toolforge Documentation Index
 
 Auto-generated index of all Toolforge tool documentation.

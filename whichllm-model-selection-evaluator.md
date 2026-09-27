@@ -1,3 +1,11 @@
+<!--
+title: "WhichLLM v2.4.0 Model Selection & OpenRouter Evaluator"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: product-toolforge
+-->
+
 # WhichLLM v2.4.0 Model Selection & OpenRouter Evaluator
 
 ## Architecture & Purpose

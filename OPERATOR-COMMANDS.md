@@ -1,3 +1,11 @@
+<!--
+title: "Toolforge Phase 1.4–1.7 Operator Commands"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: product-toolforge
+-->
+
 # Toolforge Phase 1.4–1.7 Operator Commands
 
 Quick reference for running and testing all components.

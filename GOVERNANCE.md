@@ -1,3 +1,11 @@
+<!--
+title: "Toolforge Governance"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: product-toolforge
+-->
+
 # Toolforge Governance
 
 Naming, versioning, and lifecycle rules for all tools.

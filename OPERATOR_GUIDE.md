@@ -1,3 +1,11 @@
+<!--
+title: "Toolforge Operator Guide"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: product-toolforge
+-->
+
 # Toolforge Operator Guide
 
 Complete guide for discovering, running, managing, and troubleshooting tools.

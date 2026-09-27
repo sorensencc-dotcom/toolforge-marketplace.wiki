@@ -1,3 +1,11 @@
+<!--
+title: "Production Promotion Prerequisites Tracker"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: product-toolforge
+-->
+
 # Production Promotion Prerequisites Tracker
 
 **Status**: 🔒 BLOCKED — current checkout has no verified production prerequisite  

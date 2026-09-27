@@ -1,3 +1,11 @@
+<!--
+title: "Wiki Activity Log"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: product-toolforge
+-->
+
 # Wiki Activity Log
 
 ## [2026-08-18 17:58] auto-synthesize

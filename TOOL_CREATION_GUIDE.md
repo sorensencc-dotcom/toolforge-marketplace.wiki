@@ -1,3 +1,11 @@
+<!--
+title: "Tool Creation Guide"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: product-toolforge
+-->
+
 # Tool Creation Guide
 
 Step-by-step guide for creating and registering new Toolforge tools.
